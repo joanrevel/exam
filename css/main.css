@@ -26,14 +26,14 @@ nav {
 .svgtop {
   margin-top: 0px;
   background-color: black;
-  padding: 36px 30px;
+  padding: 31px 30px;
 }
 .ptop1 {
   margin-bottom: 0px;
   margin-top: 0px;
   font-weight: 500;
   font-size: 26px;
-  padding: 10px;
+  padding: 10px 15px 0px 15px;
   background-color: #feea0f;
 }
 .vbtn {
@@ -155,6 +155,7 @@ table {
   transform: scale(0.5);
 }
 .svgcloud {
+  max-width: 100%;
   display: flex;
 }
 #svgn1 {
@@ -167,30 +168,44 @@ h3 {
   box-shadow: 5px 5px 0px 0px #00000059;
 }
 .bluebox1 {
+  width: max-content;
   background-color: #feea0f;
 }
 .bluebox2 {
+  width: max-content;
   background-color: #3fab6d;
   color: white;
 }
 .bluebox3 {
+  margin-left: 12%;
+  width: max-content;
   background-color: #f5b1b8;
 }
 .bluebox4 {
+  margin-left: 22%;
+  width: max-content;
   background-color: #4e366d;
   color: white;
 }
 .bluebox5 {
+  width: max-content;
   background-color: #f5b1b8;
 }
 .bluebox6 {
+  width: max-content;
   background-color: #eb5b5a;
 }
 .bluebox7 {
+  width: max-content;
   margin-bottom: 40px;
   font-weight: 700;
   padding: 15px 25px;
   background-color: white;
+}
+.bluebox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 .bluetxt {
   text-align: center;
@@ -238,7 +253,12 @@ h3 {
 .pink {
   background-color: #f5b1b8;
 }
-
+.festival {
+  margin-top: 40px;
+}
+.svgf {
+  margin: 0px 5% 0px 5%;
+}
 .table3 {
   width: 86%;
   margin: 0px 7% 0px 7%;
@@ -246,11 +266,171 @@ h3 {
   border-collapse: collapse;
   border: 2px solid;
 }
-.th1 {
+.th2 {
+  padding: 12px 0px 12px 0px;
   color: white;
   background-color: #000000;
 }
+.svg {
+  display: flex;
+  justify-content: center;
+}
+.fbtn {
+  letter-spacing: 1px;
+  font-weight: 700;
+  background-color: #feea0f;
+  padding: 13px 15px;
+  border: none;
+}
+.fbtn:active {
+  transform: scale(0.92);
+}
+.ftxt {
+  margin-bottom: 80px;
+  font-weight: 400;
+  font-size: 17px;
+  margin-left: 5%;
+  margin-right: 5%;
+}
+footer {
+  padding: 40px 6%;
+  background-color: black;
+  color: white;
+}
+#email {
+  width: 100%;
+  color: white;
+  margin-bottom: 20px;
+  background-color: #000000;
+  border: none;
+  border-bottom: solid 1px white;
+}
+#email::placeholder {
+  color: white;
+}
+.input {
+  margin-bottom: 15px;
+  font-size: 12.5px;
+}
+
+.ftitle {
+  font-weight: 900;
+  font-size: 32px;
+}
+li::marker {
+  color: black;
+}
+.olo {
+  font-weight: 700;
+  font-size: 18px;
+}
+.ol {
+  font-weight: 400;
+  font-size: 15px;
+}
+.endbtn {
+  font-size: 15px;
+  color: white;
+  border: 2px solid white;
+  background-color: black;
+  font-weight: 700;
+  padding: 13px 33px;
+}
+.endbtn:active {
+  transform: scale(0.92);
+}
+.endbtns {
+  gap: 15px;
+  max-width: 60%;
+  display: flex;
+  flex-direction: column;
+}
+#f {
+  padding: 13px 33px;
+}
+.f1 {
+  font-weight: 700;
+  font-size: 14px;
+}
+.end {
+  font-size: 13px;
+  gap: 20px;
+  display: flex;
+}
+.pend {
+  margin: 0px;
+}
+.carrée {
+  margin-top: 10px;
+  margin-right: 4px;
+  font-size: 700;
+  padding: 10px;
+  color: white;
+  background-color: black;
+  border: 1px solid white;
+}
+#c1 {
+  padding: 10px 6px;
+}
+.pinktitle {
+  padding: 0px 0px;
+  text-align: center;
+}
+
 @media screen and (min-width: 430px) {
+  .endbtn {
+    max-width: 50%;
+  }
+  #f {
+    max-width: 50%;
+  }
+  .endall {
+    gap: 35px;
+    display: flex;
+  }
+  .svgf {
+    width: 720px;
+    height: 480px;
+  }
+  .bluebox3 {
+    margin: 0px;
+  }
+  .bluebox4 {
+    margin: 0px;
+  }
+  .r1 {
+    align-items: center;
+    gap: 10px;
+    display: flex;
+  }
+  .bluetxt {
+    margin: 0px 15%;
+  }
+  .pinktitle {
+    padding: 40px 0px;
+    text-align: center;
+  }
+  .r2 {
+    align-items: center;
+    gap: 10px;
+    display: flex;
+  }
+  .bluebox {
+    display: flex;
+    flex-direction: column;
+  }
+  #svgn1 {
+    transform: scale(0.78);
+    position: relative;
+    right: 100px;
+    bottom: 8px;
+  }
+  #svgn {
+    top: 30px;
+    transform: scale(0.78);
+    position: relative;
+    left: 100px;
+  }
   .tables {
     justify-content: space-between;
     display: flex;
@@ -289,8 +469,7 @@ h3 {
   .yelo {
     display: flex;
   }
-  .yellow {
-  }
+
   .vtxt1 {
     font-size: 48px;
   }
